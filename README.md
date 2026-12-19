@@ -21,6 +21,8 @@
 | Stacks | [Java + Flowable + MySQL](stacks/java/flowable-mysql.md) | 特定技術的流程及資料一致性約束 |
 | Checklists | [重構檢查清單](checklists/refactoring-checklist.md) | 實作前後的品質檢查 |
 
+- [八個開發技能與安裝指南](skills/README.md)
+
 ## 使用方法
 
 1. 將相關 Markdown 文件提供給 AI Agent，或複製到其可讀取的專案工作區。

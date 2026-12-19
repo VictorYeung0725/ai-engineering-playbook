@@ -1,0 +1,96 @@
+{
+  "source": "https://github.com/sirius-cc-wu/sirius-skills",
+  "revision": "4fca91aa2f8aa4bba7c0b8032f2a26bc2305e515",
+  "files": [
+    {
+      "path": "skills/architecture/SKILL.md",
+      "sha": "5e560e4b2b53d72e49f20534d6904fa83b048add",
+      "size": 5165
+    },
+    {
+      "path": "skills/architecture/agents/openai.yaml",
+      "sha": "d05a725687d45b2ceaf41562fb79d745b03565f6",
+      "size": 258
+    },
+    {
+      "path": "skills/architecture/references/rust.md",
+      "sha": "589437bb284304a8cb2af7b035aa063c01949878",
+      "size": 3708
+    },
+    {
+      "path": "skills/architecture/references/views-and-factors.md",
+      "sha": "3dd0379d26dc0c8c22d849163ef53520dd31a6b3",
+      "size": 3188
+    },
+    {
+      "path": "skills/code-smell/SKILL.md",
+      "sha": "6bd5a9d5845cefa8d882ba4301911e56d951d449",
+      "size": 7562
+    },
+    {
+      "path": "skills/code-smell/references/code-smell-catalog.md",
+      "sha": "25c029de820de70102eceab4670d95fac73180d7",
+      "size": 7007
+    },
+    {
+      "path": "skills/design-smell/SKILL.md",
+      "sha": "5c5f3cfe3dcfcb18c4c4f229f027503ac5c512f2",
+      "size": 8580
+    },
+    {
+      "path": "skills/design-smell/references/design-smell-catalog.md",
+      "sha": "16fd41db4dfe9b4aede609262c24ab98f11f8713",
+      "size": 8626
+    },
+    {
+      "path": "skills/example-mapping/SKILL.md",
+      "sha": "807c76aec3182058d7f05e899485d856ed07cb40",
+      "size": 2893
+    },
+    {
+      "path": "skills/feature-mapping/SKILL.md",
+      "sha": "54e3f742762bc5fccec5403cef044b40d5141282",
+      "size": 5284
+    },
+    {
+      "path": "skills/system-behavior/SKILL.md",
+      "sha": "63ccdfcc010ad48631da8efe921a47e17b61b35b",
+      "size": 4064
+    },
+    {
+      "path": "skills/system-behavior/agents/openai.yaml",
+      "sha": "f03e1ac6d60e15c24cfe1ba3bc300e5e85b6b1eb",
+      "size": 268
+    },
+    {
+      "path": "skills/system-behavior/references/worked-contract.md",
+      "sha": "c73e57b89f28683181fd5f273aa76b6a23f97067",
+      "size": 2300
+    },
+    {
+      "path": "skills/test-design/SKILL.md",
+      "sha": "470cf1846647e81562c2d9b8a5b49f8c0cdd4218",
+      "size": 10909
+    },
+    {
+      "path": "skills/vision/SKILL.md",
+      "sha": "8381c5e467f312213124e3839f7387e146c77a4e",
+      "size": 14999
+    },
+    {
+      "path": "skills/vision/agents/openai.yaml",
+      "sha": "aec180b8d43755d6bdf3f081ba0dfe703f5ade36",
+      "size": 262
+    },
+    {
+      "path": "skills/design-repository-artifact-layout/references/markdown-artifact-frontmatter.md",
+      "sha": "50334ef1327a9843764d1589cd5ce4e05be1ac9a",
+      "size": 5358
+    },
+    {
+      "path": "skills/select-technical-artifacts/references/artifact-selection-budget.md",
+      "sha": "de3b299119cb52b771248d7dc4e8cb54f048e093",
+      "size": 4177
+    }
+  ]
+}
